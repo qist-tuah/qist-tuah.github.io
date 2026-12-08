@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line is what makes the site scale properly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qistina Aqilah | Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Qistina Aqilah, a Data Science undergraduate at Universiti Malaya.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Qistina.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <img src="profile.jpg" alt="Profile photo of Qistina Aqilah" class="profile-photo">
+        <div class="hero-text">
+          <p class="greeting">Hi, I'm</p>
+          <h1>Qistina Aqilah binti Abdul Razak Tuah</h1>
+          <p class="tagline">Data Science Undergraduate at Universiti Malaya</p>
+          <p class="intro">
+            I'm a third-year Computer Science (Data Science) student who loves turning
+            messy, real-world data into something people can actually use, whether that's
+            an NLP model, an interactive dashboard or a clear story told through charts.
+            I'm currently looking for an internship where I can learn from real projects
+            and contribute to a data team.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ME ===== -->
+    <section id="about" class="alt-bg">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-text">
+          <p>
+            I'm currently in my third year of the Bachelor of Computer Science (Data Science)
+            at the Faculty of Computer Science and Information Technology (FSKTM),
+            Universiti Malaya. My coursework covers data analytics, natural language
+            processing, big data processing and computer networking.
+          </p>
+          <p>
+            I'm most interested in NLP, data visualisation and applying machine learning to
+            problems that matter locally. For my final year project, I'm working on detecting
+            deepfake voices in Malaysian scam calls.
+          </p>
+          <p>
+            Outside the classroom, I've directed several student events and trips, and I've
+            played netball since high school, including captaining my team at the Dean's Cup.
+            Leading people under pressure has taught me just as much as any lecture has.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. TECHNICAL SKILLS ===== -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Programming Languages</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>PySpark</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Software &amp; Tools</h3>
+            <ul class="tags">
+              <li>VS Code</li>
+              <li>Jupyter Notebook</li>
+              <li>Streamlit</li>
+              <li>Power BI</li>
+              <li>Microsoft Excel</li>
+              <li>SAS</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Technical Skills</h3>
+            <ul class="tags">
+              <li>Data Cleaning</li>
+              <li>Data Visualisation</li>
+              <li>Natural Language Processing</li>
+              <li>Dashboard Development</li>
+              <li>Big Data Processing</li>
+              <li>Power Query &amp; DAX</li>
+              <li>Matplotlib &amp; Seaborn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. PROJECTS (at least two) ===== -->
+    <section id="projects" class="alt-bg">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+
+          <div class="card project-card">
+            <h3>Malaysian Fake News Detector</h3>
+            <p>
+              A machine learning tool that classifies Malaysian news content as real or
+              fake, with an interactive Streamlit web app so anyone can paste in text and
+              get an instant prediction.
+            </p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>NLP</li>
+              <li>Streamlit</li>
+            </ul>
+            <a href="https://github.com/qist-tuah/malaysian-fake-news-detector" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+          </div>
+
+          <div class="card project-card">
+            <h3>Malaysian Cost-of-Living Dashboard</h3>
+            <p>
+              An interactive dashboard built on open data from the Department of Statistics
+              Malaysia (DOSM) that helps users explore how living costs vary and change
+              across Malaysia.
+            </p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Streamlit</li>
+              <li>DOSM Open Data</li>
+            </ul>
+            <a href="https://github.com/qist-tuah" target="_blank" rel="noopener" class="project-link">View on GitHub &rarr;</a>
+          </div>
+
+          <div class="card project-card">
+            <h3>Sustainable Tourism Pressure &amp; Risk Monitoring System</h3>
+            <p>
+              My team's entry for the DOSM Datathon 2026: a monitoring system that uses
+              official statistics to flag areas where tourism activity may be putting
+              pressure on local resources.
+            </p>
+            <ul class="tags">
+              <li>Data Analytics</li>
+              <li>Datathon</li>
+              <li>Teamwork</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. EDUCATION ===== -->
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="grid">
+          <div class="card edu-card">
+            <h3>Bachelor of Computer Science (Data Science)</h3>
+            <p><strong>Universiti Malaya</strong>, Faculty of Computer Science and Information Technology (FSKTM)</p>
+            <p class="meta">Expected graduation: 2028</p>
+            <p class="meta">CGPA: 3.73</p>
+          </div>
+          <div class="card edu-card">
+            <!-- EDIT THIS: replace with your real foundation / pre-university details -->
+            <h3>Foundation in Physical Science</h3>
+            <p><strong>Pusat Asasi Sains Universiti Malaya</strong>, Kuala Lumpur</p>
+            <p class="meta">2023 – 2024</p>
+            <p class="meta">CGPA: 3.95 </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. CONTACT ===== -->
+    <section id="contact" class="alt-bg">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-intro">I'm open to internship opportunities and collaborations. Feel free to reach out!</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:q.ist150302@gmail.com">q.ist150302@gmail.com</a></li>
+          <li><span>LinkedIn</span><a href="https://linkedin.com/in/qistina-aqilah-abdul-razak-tuah-34085842a" target="_blank" rel="noopener">Qistina Aqilah</a></li>
+          <li><span>GitHub</span><a href="https://github.com/qist-tuah" target="_blank" rel="noopener">github.com/qist-tuah</a></li>
+          <li><span>Location</span>Kuala Lumpur, Malaysia</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Qistina Aqilah. Hosted on GitHub Pages.</p>
+  </footer>
+
+</body>
+</html>
